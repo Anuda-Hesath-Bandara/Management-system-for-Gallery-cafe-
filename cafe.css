@@ -1,0 +1,559 @@
+/* Header Section */
+header {
+  background: #f8f8f8; 
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+body{
+  background-color: rgb(6, 6, 6);
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #f8f8f8; 
+  color: #d4af37; 
+}
+
+/* Nav container styles */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; 
+  padding: 15px 25px; 
+  background-image: url('images/ytt.jpg'); 
+  background-size: cover; 
+  background-position: center center; 
+  background-repeat: no-repeat; 
+  border-bottom: 3px solid gold; 
+}
+.nav .logo img {
+  max-width: 80px; 
+  height: auto; 
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links li {
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #d4af37; 
+  padding: 10px 15px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffffff; 
+  background-color: #d4af37; 
+}
+
+.nav-links select {
+  padding: 5px;
+  border: none;
+  border-radius: 4px;
+  background-color: #d4af37; 
+  color: white;
+  border: 1px solid white;
+  cursor: pointer;
+}
+
+.nav-links select:hover {
+  background-color: white;
+  color: #d4af37; 
+}
+
+.nav-links button {
+  background-color: #d4af37; 
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.nav-links button a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links button:hover {
+  background-color: white;
+  color: #d4af37; 
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+}
+
+.search input[type="text"] {
+  padding: 5px;
+  border: 1px solid #d4af37; 
+  border-radius: 5px;
+}
+
+.search button {
+  background-color: #d4af37; 
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.search button:hover {
+  background-color: black;
+  color: #d4af37; 
+}
+
+
+/* Main Content Section */
+.hotel-section {
+  padding: 20px;
+  background-color: #f0f0f0; 
+  border: 2px solid #d4af37; 
+  border-radius: 8px; 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+  color: #333; 
+}
+
+
+.hotel-section h2 {
+  font-size: 24px;
+  color: #d4af37; 
+  border-bottom: 2px solid #d4af37; 
+  padding-bottom: 10px; 
+  margin-bottom: 20px; 
+}
+
+.hotel-section p {
+  font-size: 16px;
+  color: #333; 
+}
+
+.hotel-section img {
+  width: 100%;
+  height: auto; 
+  max-width: 600px; 
+  display: block;
+  margin-top: 15px;
+  border: 2px solid #d4af37; 
+  border-radius: 8px; 
+}
+
+.section {
+  padding: 45px 0;
+}
+
+.sign-in, .log-out {
+  border-radius: 10px;
+}
+
+.hotel-section {
+  background-color: #fff;
+  padding: 40px 0;
+  text-align: center;
+}
+
+.hotel-section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.hotel-section p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.hotel-section img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.section p {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #666;
+}
+
+/* Menu Section */
+.menu-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px; 
+  justify-content: center; 
+}
+
+.menu-item {
+  flex: 1 1 calc(33.333% - 20px); 
+  text-align: center;
+  border-radius: 8px;
+  background-color: #ffffff; 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+  padding: 20px;
+  transition: box-shadow 0.3s ease;
+}
+
+.menu-item img {
+  width: 100%;
+  height: auto; 
+  max-width: 500px; 
+  max-height: 350px;
+  object-fit: cover; 
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.menu-item h3 {
+  margin-top: 10px;
+  color: #333; 
+}
+
+.menu-item p {
+  color: #555; 
+}
+
+.menu-item button {
+  background-color: #d4af37; 
+  color: #ffffff; 
+  border: 1px solid #d4af37; 
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  margin-top: 10px; 
+}
+
+.menu-item button:hover {
+  background-color: #ffffff; 
+  color: #d4af37; 
+  border: 1px solid #d4af37; 
+}
+
+/* Footer Section */
+footer {
+  background: #ffffff;
+  color: #333;
+  text-align: center;
+  padding: 10px 0;
+  border-top: 1px solid #ddd;
+}
+
+footer p {
+  margin: 0;
+}
+
+.social-media {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+}
+
+.social-icon img {
+  width: 40px;
+  height: 40px;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.social-icon img:hover {
+  transform: scale(1.2);
+  opacity: 0.8;
+}
+
+/* General Styles for h2 Elements */
+h2 {
+  font-size: 36px;
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  padding: 10px;
+  background-color: #f9f9f9;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-transform: uppercase;
+}
+
+/* Specific styles for h2 in different sections */
+.section h2 {
+  font-size: 32px;
+  color: #444;
+}
+
+.hotel-section h2 {
+  font-size: 28px;
+  color: #222;
+}
+
+/* Image Slider Styles */
+.container {
+  position: relative;
+}
+
+.mySlides {
+  display: none;
+}
+
+.cursor {
+  cursor: pointer;
+}
+
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 16px;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+.prev:hover, .next:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+.caption-container {
+  text-align: center;
+  background-color: #222;
+  padding: 2px 16px;
+  color: white;
+}
+
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.column {
+  float: left;
+  width: 16.66%;
+}
+
+.demo {
+  opacity: 0.6;
+}
+
+.active, .demo:hover {
+  opacity: 1;
+}
+
+/* Responsive Layout */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.column {
+  flex: 1;
+  min-width: 300px;
+  margin: 10px;
+}
+
+.column .content {
+  overflow: hidden;
+}
+
+.column .content img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.column .content:hover img {
+  transform: scale(1.1);
+}
+
+/* Menu Item Container Styles */
+
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.menu-item {
+  width: 300px;
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.menu-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.menu-item h3 {
+  font-size: 1.2em;
+  margin: 10px 0;
+}
+
+.menu-item button {
+  display: block;
+  margin: 10px auto;
+  padding: 10px 20px;
+  background-color: #d4af37; 
+  color: #fff; 
+  border: 1px solid #d4af37; 
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.menu-item button:hover {
+  background-color: #ffffff; 
+  color: #d4af37; 
+  border: 1px solid #d4af37; 
+}
+
+
+/* Gallery Styles */
+div.gallery {
+  border: 1px solid #ccc;
+}
+
+div.gallery:hover {
+  border: 1px solid #777;
+}
+
+div.gallery img {
+  width: 100%;
+  height: auto;
+}
+
+div.desc {
+  padding: 15px;
+  text-align: center;
+}
+
+.responsive {
+  padding: 0 6px;
+  float: left;
+  width: 24.99999%;
+}
+
+@media only screen and (max-width: 700px) {
+  .responsive {
+      width: 49.99999%;
+      margin: 6px 0;
+  }
+}
+
+@media only screen and (max-width: 500px) {
+  .responsive {
+      width: 100%;
+  }
+}
+
+.clearfix:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+/* Container for parking availability section */
+
+h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+
+/* Responsive grid for parking availability */
+.responsive {
+  padding: 0 6px;
+  float: left;
+  width: 25%; 
+  box-sizing: border-box;
+}
+
+
+
+/* Gallery box styling */
+.gallery {
+  border: 1px solid #ddd;
+  border-radius: 8px; 
+  overflow: hidden;
+  transition: border-color 0.3s ease;
+  margin-bottom: 20px; 
+}
+
+.gallery:hover {
+  border-color: #777; 
+}
+
+/* Image styling */
+.gallery img {
+  width: 100%;
+  height: auto;
+  display: block; 
+}
+
+/* Description styling */
+.desc {
+  padding: 15px;
+  text-align: center;
+}
+
+/* Clearfix to ensure proper floating */
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Responsive adjustments */
+@media only screen and (max-width: 700px) {
+  .responsive {
+    width: 100%; 
+  }
+}
